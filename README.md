@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-206 exercises in course order.
+207 exercises in course order.
 
 ## Python for Engineers
 
@@ -248,5 +248,6 @@
 - [Box Plot Statistics](data-science-box-plot-statistics/)
 - [Empirical CDF](data-science-ecdf/)
 - [Kernel Density Estimation](data-science-kernel-density/)
+- [Quantile-Quantile Plots](data-science-quantile-plots/)
 
 <!-- exercise-index:end -->
