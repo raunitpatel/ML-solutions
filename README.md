@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-204 exercises in course order.
+205 exercises in course order.
 
 ## Python for Engineers
 
@@ -246,5 +246,6 @@
 
 - [Histogram Bins](data-science-histogram-bins/)
 - [Box Plot Statistics](data-science-box-plot-statistics/)
+- [Empirical CDF](data-science-ecdf/)
 
 <!-- exercise-index:end -->
