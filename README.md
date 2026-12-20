@@ -1,8 +1,8 @@
-# My TrenTorch Solutions
+# ML Practice
 
-<!-- trentorch-index:start -->
+<!-- exercise-index:start -->
 
-204 solutions in [TrenTorch curriculum order](https://trentorch.com/modules).
+204 exercises in course order.
 
 ## Python for Engineers
 
@@ -247,4 +247,4 @@
 - [Histogram Bins](data-science-histogram-bins/)
 - [Box Plot Statistics](data-science-box-plot-statistics/)
 
-<!-- trentorch-index:end -->
+<!-- exercise-index:end -->
