@@ -6,8 +6,10 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parent.parent
-START = "<!-- trentorch-index:start -->"
-END = "<!-- trentorch-index:end -->"
+START = "<!-- exercise-index:start -->"
+END = "<!-- exercise-index:end -->"
+TITLE = "# ML Practice"
+LEGACY_TITLE = "# My TrenTorch Solutions"
 SLUG = re.compile(r"[a-z0-9][a-z0-9-]*")
 
 
@@ -16,9 +18,7 @@ def escape_title(title):
 
 
 def render_index(curriculum, solved):
-    lines = [
-        f"{len(solved)} solutions in [TrenTorch curriculum order](https://trentorch.com/modules)."
-    ]
+    lines = [f"{len(solved)} exercises in course order."]
     remaining = set(solved)
 
     for module, chapters in curriculum:
@@ -35,7 +35,7 @@ def render_index(curriculum, solved):
             lines.extend(["", f"## {escape_title(module)}", *module_lines])
 
     if remaining:
-        lines.extend(["", "## Other solved exercises", ""])
+        lines.extend(["", "## Other Exercises", ""])
         for slug in sorted(remaining):
             lines.append(f"- [{slug.replace('-', ' ').title()}]({slug}/)")
 
@@ -52,15 +52,20 @@ def update_readme(root):
         and any(file.is_file() for file in folder.glob("solution.*"))
     }
     readme = root / "README.md"
-    original = readme.read_text(encoding="utf-8") if readme.exists() else "# My TrenTorch Solutions\n"
+    original = readme.read_text(encoding="utf-8") if readme.exists() else f"{TITLE}\n"
+    source = original.replace("<!-- trentorch-index:start -->", START)
+    source = source.replace("<!-- trentorch-index:end -->", END)
+    heading, newline, body = source.partition("\n")
+    if heading == LEGACY_TITLE:
+        source = TITLE + newline + body
     section = f"{START}\n\n{render_index(curriculum, solved)}\n\n{END}"
 
-    if START in original or END in original:
-        if original.count(START) != 1 or original.count(END) != 1 or original.index(START) > original.index(END):
-            raise ValueError("README.md has invalid TrenTorch index markers")
-        updated = original[:original.index(START)] + section + original[original.index(END) + len(END):]
+    if START in source or END in source:
+        if source.count(START) != 1 or source.count(END) != 1 or source.index(START) > source.index(END):
+            raise ValueError("README.md has invalid exercise index markers")
+        updated = source[:source.index(START)] + section + source[source.index(END) + len(END):]
     else:
-        updated = f"{original.rstrip()}\n\n{section}\n"
+        updated = f"{source.rstrip()}\n\n{section}\n"
 
     if updated != original:
         readme.write_text(updated, encoding="utf-8")
