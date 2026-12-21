@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-208 exercises in course order.
+209 exercises in course order.
 
 ## Python for Engineers
 
@@ -250,5 +250,6 @@
 - [Kernel Density Estimation](data-science-kernel-density/)
 - [Quantile-Quantile Plots](data-science-quantile-plots/)
 - [Figures, Axes & Line Plots](data-science-matplotlib-figure-axes-lines/)
+- [Scatter Plots: Colour, Size & Fits](data-science-matplotlib-scatter-colour-size/)
 
 <!-- exercise-index:end -->
