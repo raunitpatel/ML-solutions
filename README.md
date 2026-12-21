@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-211 exercises in course order.
+212 exercises in course order.
 
 ## Python for Engineers
 
@@ -256,5 +256,6 @@
 ### Data Preparation
 
 - [Detecting & Imputing Missing Values](math-missing-values/)
+- [Outlier Detection](math-outlier-detection/)
 
 <!-- exercise-index:end -->
