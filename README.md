@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-209 exercises in course order.
+210 exercises in course order.
 
 ## Python for Engineers
 
@@ -251,5 +251,6 @@
 - [Quantile-Quantile Plots](data-science-quantile-plots/)
 - [Figures, Axes & Line Plots](data-science-matplotlib-figure-axes-lines/)
 - [Scatter Plots: Colour, Size & Fits](data-science-matplotlib-scatter-colour-size/)
+- [Bar Charts: Simple, Grouped & Stacked](data-science-matplotlib-bar-charts/)
 
 <!-- exercise-index:end -->
