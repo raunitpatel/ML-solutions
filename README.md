@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-210 exercises in course order.
+211 exercises in course order.
 
 ## Python for Engineers
 
@@ -252,5 +252,9 @@
 - [Figures, Axes & Line Plots](data-science-matplotlib-figure-axes-lines/)
 - [Scatter Plots: Colour, Size & Fits](data-science-matplotlib-scatter-colour-size/)
 - [Bar Charts: Simple, Grouped & Stacked](data-science-matplotlib-bar-charts/)
+
+### Data Preparation
+
+- [Detecting & Imputing Missing Values](math-missing-values/)
 
 <!-- exercise-index:end -->
