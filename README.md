@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-215 exercises in course order.
+216 exercises in course order.
 
 ## Python for Engineers
 
@@ -260,5 +260,6 @@
 - [Outlier Detection](math-outlier-detection/)
 - [One-Hot Encoding](math-one-hot-encoding/)
 - [Ordinal & Target Encoding](data-science-ordinal-target-encoding/)
+- [Feature Scaling](math-feature-scaling/)
 
 <!-- exercise-index:end -->
