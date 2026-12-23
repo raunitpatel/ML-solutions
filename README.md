@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-216 exercises in course order.
+217 exercises in course order.
 
 ## Python for Engineers
 
@@ -261,5 +261,6 @@
 - [One-Hot Encoding](math-one-hot-encoding/)
 - [Ordinal & Target Encoding](data-science-ordinal-target-encoding/)
 - [Feature Scaling](math-feature-scaling/)
+- [Skew Transforms](data-science-skew-transforms/)
 
 <!-- exercise-index:end -->
