@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-214 exercises in course order.
+215 exercises in course order.
 
 ## Python for Engineers
 
@@ -259,5 +259,6 @@
 - [Missingness Patterns](data-science-missingness-patterns/)
 - [Outlier Detection](math-outlier-detection/)
 - [One-Hot Encoding](math-one-hot-encoding/)
+- [Ordinal & Target Encoding](data-science-ordinal-target-encoding/)
 
 <!-- exercise-index:end -->
