@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-217 exercises in course order.
+218 exercises in course order.
 
 ## Python for Engineers
 
@@ -262,5 +262,6 @@
 - [Ordinal & Target Encoding](data-science-ordinal-target-encoding/)
 - [Feature Scaling](math-feature-scaling/)
 - [Skew Transforms](data-science-skew-transforms/)
+- [Feature Engineering](math-feature-engineering/)
 
 <!-- exercise-index:end -->
