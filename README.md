@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-219 exercises in course order.
+220 exercises in course order.
 
 ## Python for Engineers
 
@@ -264,5 +264,6 @@
 - [Skew Transforms](data-science-skew-transforms/)
 - [Feature Engineering](math-feature-engineering/)
 - [Feature Selection](data-science-feature-selection/)
+- [Stratified Sampling](math-stratified-sampling/)
 
 <!-- exercise-index:end -->
