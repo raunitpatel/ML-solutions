@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-223 exercises in course order.
+224 exercises in course order.
 
 ## Python for Engineers
 
@@ -268,5 +268,9 @@
 - [Train, Validation & Test Splits](data-science-data-splits/)
 - [Class Imbalance](data-science-class-imbalance/)
 - [Data Leakage](math-data-leakage/)
+
+### Data Storage & Retrieval
+
+- [Hash Tables](data-storage-hash-tables/)
 
 <!-- exercise-index:end -->
