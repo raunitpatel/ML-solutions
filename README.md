@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-221 exercises in course order.
+222 exercises in course order.
 
 ## Python for Engineers
 
@@ -266,5 +266,6 @@
 - [Feature Selection](data-science-feature-selection/)
 - [Stratified Sampling](math-stratified-sampling/)
 - [Train, Validation & Test Splits](data-science-data-splits/)
+- [Class Imbalance](data-science-class-imbalance/)
 
 <!-- exercise-index:end -->
