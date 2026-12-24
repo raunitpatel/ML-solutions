@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-224 exercises in course order.
+225 exercises in course order.
 
 ## Python for Engineers
 
@@ -272,5 +272,6 @@
 ### Data Storage & Retrieval
 
 - [Hash Tables](data-storage-hash-tables/)
+- [Binary Search & Sorted Indexes](data-storage-binary-search/)
 
 <!-- exercise-index:end -->
