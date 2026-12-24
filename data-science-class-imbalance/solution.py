@@ -32,8 +32,8 @@ def random_oversample(X: np.ndarray, y: np.ndarray, rng: np.random.Generator) ->
     for cat in a:
         rows = np.where(y == cat)[0]
         rows_selected = rng.choice(rows, size = max_count - len(rows), replace = True)
-        X_resampled = np.append(X_resampled, X[rows_selected],axis = 0)
-        y_resampled = np.append(y_resampled, y[rows_selected],axis = 0)
+        X_resampled = np.concatenate([X_resampled, X[rows_selected]],axis = 0)
+        y_resampled = np.concatenate([y_resampled, y[rows_selected]],axis = 0)
 
     return (X_resampled, y_resampled)
         
