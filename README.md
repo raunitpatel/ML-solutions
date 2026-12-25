@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-260 exercises in course order.
+261 exercises in course order.
 
 ## Python for Engineers
 
@@ -311,5 +311,6 @@
 - [UNION Combining Queries](db-sql-union/)
 - [SUM with GROUP BY](db-sql-sum-group/)
 - [MAX and MIN](db-sql-max-min/)
+- [DISTINCT COUNT](db-sql-distinct-count/)
 
 <!-- exercise-index:end -->
