@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-258 exercises in course order.
+259 exercises in course order.
 
 ## Python for Engineers
 
@@ -309,5 +309,6 @@
 - [MULTIPLE JOIN](db-sql-multiple-join/)
 - [NTH Highest Value](db-sql-nth-highest/)
 - [UNION Combining Queries](db-sql-union/)
+- [SUM with GROUP BY](db-sql-sum-group/)
 
 <!-- exercise-index:end -->
