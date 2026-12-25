@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-229 exercises in course order.
+230 exercises in course order.
 
 ## Python for Engineers
 
@@ -277,5 +277,6 @@
 - [LRU Cache](data-storage-lru-cache/)
 - [Bloom Filters](data-storage-bloom-filter/)
 - [Joins](data-storage-joins/)
+- [Group-By & Aggregation](data-storage-group-by/)
 
 <!-- exercise-index:end -->
