@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-246 exercises in course order.
+247 exercises in course order.
 
 ## Python for Engineers
 
@@ -297,5 +297,6 @@
 - [AND Compound Filtering](db-sql-and-filter/)
 - [OR Alternative Filtering](db-sql-or-filter/)
 - [IS NULL Checking](db-sql-is-null/)
+- [LIKE Pattern Matching](db-sql-like/)
 
 <!-- exercise-index:end -->
