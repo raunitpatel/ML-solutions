@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-243 exercises in course order.
+244 exercises in course order.
 
 ## Python for Engineers
 
@@ -294,5 +294,6 @@
 - [LIMIT Pagination](db-sql-limit/)
 - [COUNT Aggregation](db-sql-count/)
 - [AVG Averaging](db-sql-avg/)
+- [AND Compound Filtering](db-sql-and-filter/)
 
 <!-- exercise-index:end -->
