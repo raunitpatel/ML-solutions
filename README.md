@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-252 exercises in course order.
+253 exercises in course order.
 
 ## Python for Engineers
 
@@ -303,5 +303,6 @@
 - [NOT Negation](db-sql-not/)
 - [INNER JOIN Combining Tables](db-sql-join/)
 - [LEFT JOIN Preserving Left Table](db-sql-left-join/)
+- [GROUP BY Aggregation](db-sql-group-by/)
 
 <!-- exercise-index:end -->
