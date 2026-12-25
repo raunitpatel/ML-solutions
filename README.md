@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-264 exercises in course order.
+265 exercises in course order.
 
 ## Python for Engineers
 
@@ -315,5 +315,6 @@
 - [RIGHT JOIN](db-sql-right-join/)
 - [CROSS JOIN](db-sql-cross-join/)
 - [String CONCAT](db-sql-concat/)
+- [CASE WHEN](db-sql-case-when/)
 
 <!-- exercise-index:end -->
