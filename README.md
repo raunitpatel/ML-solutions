@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-249 exercises in course order.
+250 exercises in course order.
 
 ## Python for Engineers
 
@@ -300,5 +300,6 @@
 - [LIKE Pattern Matching](db-sql-like/)
 - [IN List Matching](db-sql-in-list/)
 - [BETWEEN Range Filtering](db-sql-between/)
+- [NOT Negation](db-sql-not/)
 
 <!-- exercise-index:end -->
