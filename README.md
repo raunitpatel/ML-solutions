@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-262 exercises in course order.
+263 exercises in course order.
 
 ## Python for Engineers
 
@@ -313,5 +313,6 @@
 - [MAX and MIN](db-sql-max-min/)
 - [DISTINCT COUNT](db-sql-distinct-count/)
 - [RIGHT JOIN](db-sql-right-join/)
+- [CROSS JOIN](db-sql-cross-join/)
 
 <!-- exercise-index:end -->
