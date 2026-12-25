@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-228 exercises in course order.
+229 exercises in course order.
 
 ## Python for Engineers
 
@@ -276,5 +276,6 @@
 - [Heaps & Top-K](data-storage-heaps-top-k/)
 - [LRU Cache](data-storage-lru-cache/)
 - [Bloom Filters](data-storage-bloom-filter/)
+- [Joins](data-storage-joins/)
 
 <!-- exercise-index:end -->
