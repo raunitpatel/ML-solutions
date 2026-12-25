@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-244 exercises in course order.
+245 exercises in course order.
 
 ## Python for Engineers
 
@@ -295,5 +295,6 @@
 - [COUNT Aggregation](db-sql-count/)
 - [AVG Averaging](db-sql-avg/)
 - [AND Compound Filtering](db-sql-and-filter/)
+- [OR Alternative Filtering](db-sql-or-filter/)
 
 <!-- exercise-index:end -->
