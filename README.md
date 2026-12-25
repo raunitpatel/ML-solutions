@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-237 exercises in course order.
+238 exercises in course order.
 
 ## Python for Engineers
 
@@ -288,5 +288,6 @@
 
 - [SELECT All Rows](db-sql-select-all/)
 - [SELECT Specific Columns](db-sql-select-columns/)
+- [WHERE Filtering](db-sql-where-filter/)
 
 <!-- exercise-index:end -->
