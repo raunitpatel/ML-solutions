@@ -1,0 +1,4 @@
+SELECT DISTINCT(age)
+from users
+ORDER BY age DESC
+LIMIT 1 OFFSET 1
