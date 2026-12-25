@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-261 exercises in course order.
+262 exercises in course order.
 
 ## Python for Engineers
 
@@ -312,5 +312,6 @@
 - [SUM with GROUP BY](db-sql-sum-group/)
 - [MAX and MIN](db-sql-max-min/)
 - [DISTINCT COUNT](db-sql-distinct-count/)
+- [RIGHT JOIN](db-sql-right-join/)
 
 <!-- exercise-index:end -->
