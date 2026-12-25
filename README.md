@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-254 exercises in course order.
+255 exercises in course order.
 
 ## Python for Engineers
 
@@ -305,5 +305,6 @@
 - [LEFT JOIN Preserving Left Table](db-sql-left-join/)
 - [GROUP BY Aggregation](db-sql-group-by/)
 - [HAVING Filtering Groups](db-sql-having/)
+- [SELF JOIN](db-sql-self-join/)
 
 <!-- exercise-index:end -->
