@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-231 exercises in course order.
+232 exercises in course order.
 
 ## Python for Engineers
 
@@ -279,5 +279,6 @@
 - [Joins](data-storage-joins/)
 - [Group-By & Aggregation](data-storage-group-by/)
 - [Window Functions](data-storage-window-functions/)
+- [B-Tree Indexes](data-storage-btree-index/)
 
 <!-- exercise-index:end -->
