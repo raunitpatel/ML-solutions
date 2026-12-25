@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-240 exercises in course order.
+241 exercises in course order.
 
 ## Python for Engineers
 
@@ -291,5 +291,6 @@
 - [WHERE Filtering](db-sql-where-filter/)
 - [ORDER BY Sorting](db-sql-order-by/)
 - [DISTINCT Deduplication](db-sql-distinct/)
+- [LIMIT Pagination](db-sql-limit/)
 
 <!-- exercise-index:end -->
