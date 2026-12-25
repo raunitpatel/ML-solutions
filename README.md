@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-235 exercises in course order.
+237 exercises in course order.
 
 ## Python for Engineers
 
@@ -283,5 +283,10 @@
 - [Row & Columnar Storage](data-storage-columnar-storage/)
 - [Transactions](data-storage-transactions/)
 - [Query Execution Pipeline](data-storage-query-pipeline/)
+
+### SQL & Databases
+
+- [SELECT All Rows](db-sql-select-all/)
+- [SELECT Specific Columns](db-sql-select-columns/)
 
 <!-- exercise-index:end -->
