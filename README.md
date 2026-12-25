@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-230 exercises in course order.
+231 exercises in course order.
 
 ## Python for Engineers
 
@@ -278,5 +278,6 @@
 - [Bloom Filters](data-storage-bloom-filter/)
 - [Joins](data-storage-joins/)
 - [Group-By & Aggregation](data-storage-group-by/)
+- [Window Functions](data-storage-window-functions/)
 
 <!-- exercise-index:end -->
