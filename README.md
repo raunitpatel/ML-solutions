@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-255 exercises in course order.
+256 exercises in course order.
 
 ## Python for Engineers
 
@@ -306,5 +306,6 @@
 - [GROUP BY Aggregation](db-sql-group-by/)
 - [HAVING Filtering Groups](db-sql-having/)
 - [SELF JOIN](db-sql-self-join/)
+- [MULTIPLE JOIN](db-sql-multiple-join/)
 
 <!-- exercise-index:end -->
