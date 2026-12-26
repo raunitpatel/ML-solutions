@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-274 exercises in course order.
+275 exercises in course order.
 
 ## Python for Engineers
 
@@ -325,5 +325,6 @@
 - [LAG: Access Previous Row](db-sql-lag/)
 - [LEAD: Access Next Row](db-sql-lead/)
 - [Recursive CTE: Hierarchical Data](db-sql-recursive-cte/)
+- [Date Functions: Time Calculations](db-sql-date-diff/)
 
 <!-- exercise-index:end -->
