@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-273 exercises in course order.
+274 exercises in course order.
 
 ## Python for Engineers
 
@@ -324,5 +324,6 @@
 - [ROW\_NUMBER: Unique Sequential Numbering](db-sql-row-number/)
 - [LAG: Access Previous Row](db-sql-lag/)
 - [LEAD: Access Next Row](db-sql-lead/)
+- [Recursive CTE: Hierarchical Data](db-sql-recursive-cte/)
 
 <!-- exercise-index:end -->
