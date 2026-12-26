@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-271 exercises in course order.
+272 exercises in course order.
 
 ## Python for Engineers
 
@@ -322,5 +322,6 @@
 - [RANK: Window Function with Gaps](db-sql-rank/)
 - [DENSE\_RANK: Window Function without Gaps](db-sql-dense-rank/)
 - [ROW\_NUMBER: Unique Sequential Numbering](db-sql-row-number/)
+- [LAG: Access Previous Row](db-sql-lag/)
 
 <!-- exercise-index:end -->
