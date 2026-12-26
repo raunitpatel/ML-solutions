@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-269 exercises in course order.
+270 exercises in course order.
 
 ## Python for Engineers
 
@@ -320,5 +320,6 @@
 - [Correlated Subqueries: Row-by-Row](db-sql-correlated/)
 - [Common Table Expressions (CTE): Named Queries](db-sql-cte/)
 - [RANK: Window Function with Gaps](db-sql-rank/)
+- [DENSE\_RANK: Window Function without Gaps](db-sql-dense-rank/)
 
 <!-- exercise-index:end -->
