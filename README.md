@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-266 exercises in course order.
+267 exercises in course order.
 
 ## Python for Engineers
 
@@ -317,5 +317,6 @@
 - [String CONCAT](db-sql-concat/)
 - [CASE WHEN](db-sql-case-when/)
 - [Subqueries: Nested Queries](db-sql-subquery/)
+- [Correlated Subqueries: Row-by-Row](db-sql-correlated/)
 
 <!-- exercise-index:end -->
