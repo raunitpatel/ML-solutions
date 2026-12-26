@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-277 exercises in course order.
+278 exercises in course order.
 
 ## Python for Engineers
 
@@ -328,5 +328,6 @@
 - [Date Functions: Time Calculations](db-sql-date-diff/)
 - [Indexes: Turning Scans into Searches](db-sql-perf-indexing-basics/)
 - [Reading EXPLAIN QUERY PLAN](db-sql-perf-explain-plan/)
+- [Query Hints: INDEXED BY](db-sql-perf-query-hints/)
 
 <!-- exercise-index:end -->
