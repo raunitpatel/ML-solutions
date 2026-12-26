@@ -9,4 +9,5 @@ WITH RECURSIVE reports(id, name, depth) AS (
   FROM employees e
   JOIN reports r ON e.manager_id = r.id
 )
-SELECT id, name, depth FROM reports;
+SELECT id, name, depth 
+FROM reports;
