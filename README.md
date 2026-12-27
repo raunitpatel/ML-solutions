@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-286 exercises in course order.
+287 exercises in course order.
 
 ## Python for Engineers
 
@@ -337,5 +337,9 @@
 - [Value Distributions (Histograms)](db-sql-perf-histogram-stats/)
 - [A Tiny Cost Model: Selectivity](db-sql-perf-cost-model/)
 - [Query Caching with Materialized CTEs](db-sql-perf-query-cache/)
+
+### Data Structures & Algorithms
+
+- [Implement a Trie (Prefix Tree)](dsa-trie/)
 
 <!-- exercise-index:end -->
