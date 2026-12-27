@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-285 exercises in course order.
+286 exercises in course order.
 
 ## Python for Engineers
 
@@ -336,5 +336,6 @@
 - [Schema Introspection with PRAGMA](db-sql-perf-execution-context/)
 - [Value Distributions (Histograms)](db-sql-perf-histogram-stats/)
 - [A Tiny Cost Model: Selectivity](db-sql-perf-cost-model/)
+- [Query Caching with Materialized CTEs](db-sql-perf-query-cache/)
 
 <!-- exercise-index:end -->
