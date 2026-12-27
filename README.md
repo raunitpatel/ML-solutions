@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-287 exercises in course order.
+288 exercises in course order.
 
 ## Python for Engineers
 
@@ -341,5 +341,6 @@
 ### Data Structures & Algorithms
 
 - [Implement a Trie (Prefix Tree)](dsa-trie/)
+- [Implement a Hash Table / HashMap](dsa-hashtable/)
 
 <!-- exercise-index:end -->
