@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-278 exercises in course order.
+279 exercises in course order.
 
 ## Python for Engineers
 
@@ -329,5 +329,6 @@
 - [Indexes: Turning Scans into Searches](db-sql-perf-indexing-basics/)
 - [Reading EXPLAIN QUERY PLAN](db-sql-perf-explain-plan/)
 - [Query Hints: INDEXED BY](db-sql-perf-query-hints/)
+- [Join Order Optimization](db-sql-perf-join-order/)
 
 <!-- exercise-index:end -->
