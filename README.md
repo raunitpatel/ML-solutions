@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-284 exercises in course order.
+285 exercises in course order.
 
 ## Python for Engineers
 
@@ -335,5 +335,6 @@
 - [Table Statistics with ANALYZE](db-sql-perf-statistics/)
 - [Schema Introspection with PRAGMA](db-sql-perf-execution-context/)
 - [Value Distributions (Histograms)](db-sql-perf-histogram-stats/)
+- [A Tiny Cost Model: Selectivity](db-sql-perf-cost-model/)
 
 <!-- exercise-index:end -->
