@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-281 exercises in course order.
+282 exercises in course order.
 
 ## Python for Engineers
 
@@ -332,5 +332,6 @@
 - [Join Order Optimization](db-sql-perf-join-order/)
 - [Materialized Views (Emulated in SQLite)](db-sql-perf-materialized-view/)
 - [Partition Pruning with Range Predicates](db-sql-perf-partition-pruning/)
+- [Table Statistics with ANALYZE](db-sql-perf-statistics/)
 
 <!-- exercise-index:end -->
