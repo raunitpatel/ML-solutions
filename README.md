@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-283 exercises in course order.
+284 exercises in course order.
 
 ## Python for Engineers
 
@@ -334,5 +334,6 @@
 - [Partition Pruning with Range Predicates](db-sql-perf-partition-pruning/)
 - [Table Statistics with ANALYZE](db-sql-perf-statistics/)
 - [Schema Introspection with PRAGMA](db-sql-perf-execution-context/)
+- [Value Distributions (Histograms)](db-sql-perf-histogram-stats/)
 
 <!-- exercise-index:end -->
