@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-291 exercises in course order.
+292 exercises in course order.
 
 ## Python for Engineers
 
@@ -345,5 +345,6 @@
 - [Add Two Numbers (Linked List)](dsa-linked-list-sum/)
 - [LRU Cache (Least Recently Used)](dsa-lru-cache/)
 - [Find Running Median](dsa-running-median/)
+- [Binary Search](dsa-binary-search/)
 
 <!-- exercise-index:end -->
