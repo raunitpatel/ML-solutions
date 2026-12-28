@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-297 exercises in course order.
+298 exercises in course order.
 
 ## Python for Engineers
 
@@ -351,5 +351,6 @@
 - [Two Sum](dsa-two-sum/)
 - [Palindrome Palindrome](dsa-palindrome/)
 - [Rate Limiter (Token Bucket)](dsa-rate-limiter/)
+- [Order Book (Matching Engine)](dsa-order-book/)
 
 <!-- exercise-index:end -->
