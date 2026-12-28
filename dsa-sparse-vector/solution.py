@@ -10,8 +10,12 @@ class SparseVector:
     def dot(self, other: "SparseVector") -> int:
         """Return the dot product with another SparseVector of the same length."""
         sum = 0
-        for key, val in self.dic.items():
-            if key in other.dic:
-                sum += other.dic[key] * val
-
-        return sum
+        small, big = self.dic, other.dic
+        if len(small) > len(big):
+            small, big = big, small
+        total = 0
+        for i, v in small.items():
+            w = big.get(i)
+            if w is not None:
+                total += v * w
+        return total
