@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-296 exercises in course order.
+297 exercises in course order.
 
 ## Python for Engineers
 
@@ -350,5 +350,6 @@
 - [Kth Largest Element](dsa-kth-largest/)
 - [Two Sum](dsa-two-sum/)
 - [Palindrome Palindrome](dsa-palindrome/)
+- [Rate Limiter (Token Bucket)](dsa-rate-limiter/)
 
 <!-- exercise-index:end -->
