@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-290 exercises in course order.
+291 exercises in course order.
 
 ## Python for Engineers
 
@@ -344,5 +344,6 @@
 - [Implement a Hash Table / HashMap](dsa-hashtable/)
 - [Add Two Numbers (Linked List)](dsa-linked-list-sum/)
 - [LRU Cache (Least Recently Used)](dsa-lru-cache/)
+- [Find Running Median](dsa-running-median/)
 
 <!-- exercise-index:end -->
