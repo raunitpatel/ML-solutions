@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-295 exercises in course order.
+296 exercises in course order.
 
 ## Python for Engineers
 
@@ -349,5 +349,6 @@
 - [Merge Intervals](dsa-merge-intervals/)
 - [Kth Largest Element](dsa-kth-largest/)
 - [Two Sum](dsa-two-sum/)
+- [Palindrome Palindrome](dsa-palindrome/)
 
 <!-- exercise-index:end -->
