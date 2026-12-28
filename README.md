@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-294 exercises in course order.
+295 exercises in course order.
 
 ## Python for Engineers
 
@@ -348,5 +348,6 @@
 - [Binary Search](dsa-binary-search/)
 - [Merge Intervals](dsa-merge-intervals/)
 - [Kth Largest Element](dsa-kth-largest/)
+- [Two Sum](dsa-two-sum/)
 
 <!-- exercise-index:end -->
