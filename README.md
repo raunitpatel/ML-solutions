@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-299 exercises in course order.
+300 exercises in course order.
 
 ## Python for Engineers
 
@@ -353,5 +353,6 @@
 - [Rate Limiter (Token Bucket)](dsa-rate-limiter/)
 - [Order Book (Matching Engine)](dsa-order-book/)
 - [Binary Tree Traversal](dsa-binary-tree/)
+- [Sparse Vector Multiplication](dsa-sparse-vector/)
 
 <!-- exercise-index:end -->
