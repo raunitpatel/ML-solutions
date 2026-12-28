@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-293 exercises in course order.
+294 exercises in course order.
 
 ## Python for Engineers
 
@@ -347,5 +347,6 @@
 - [Find Running Median](dsa-running-median/)
 - [Binary Search](dsa-binary-search/)
 - [Merge Intervals](dsa-merge-intervals/)
+- [Kth Largest Element](dsa-kth-largest/)
 
 <!-- exercise-index:end -->
