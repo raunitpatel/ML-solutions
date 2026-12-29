@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-302 exercises in course order.
+303 exercises in course order.
 
 ## Python for Engineers
 
@@ -356,5 +356,6 @@
 - [Sparse Vector Multiplication](dsa-sparse-vector/)
 - [Key-Value Store (Consistent Hashing)](dsa-kv-store/)
 - [Cycle Detection (Union-Find)](dsa-graph-cycles/)
+- [Topological Sort (DAG)](dsa-topological-sort/)
 
 <!-- exercise-index:end -->
