@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-307 exercises in course order.
+308 exercises in course order.
 
 ## Python for Engineers
 
@@ -366,5 +366,6 @@
 ### Supervised Models
 
 - [Hypothesis Function](linear-regression-hypothesis-function/)
+- [Mean Squared Error Loss](linear-regression-mse-loss/)
 
 <!-- exercise-index:end -->
