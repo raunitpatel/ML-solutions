@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-309 exercises in course order.
+310 exercises in course order.
 
 ## Python for Engineers
 
@@ -368,5 +368,6 @@
 - [Hypothesis Function](linear-regression-hypothesis-function/)
 - [Mean Squared Error Loss](linear-regression-mse-loss/)
 - [Gradient of MSE with Respect to w and b](linear-regression-mse-gradient/)
+- [One Gradient-Descent Update](linear-regression-gd-step/)
 
 <!-- exercise-index:end -->
