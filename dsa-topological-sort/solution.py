@@ -30,9 +30,7 @@ def solve(n: int, edges: list[list[int]]) -> list[int]:
 
     while queue:
         node = queue.popleft()
-
         ans.append(node)
-
         for val in adj[node]:
             indegree[val]-=1
             if indegree[val] == 0:
