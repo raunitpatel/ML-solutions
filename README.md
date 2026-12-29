@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-300 exercises in course order.
+301 exercises in course order.
 
 ## Python for Engineers
 
@@ -354,5 +354,6 @@
 - [Order Book (Matching Engine)](dsa-order-book/)
 - [Binary Tree Traversal](dsa-binary-tree/)
 - [Sparse Vector Multiplication](dsa-sparse-vector/)
+- [Key-Value Store (Consistent Hashing)](dsa-kv-store/)
 
 <!-- exercise-index:end -->
