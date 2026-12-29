@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-306 exercises in course order.
+307 exercises in course order.
 
 ## Python for Engineers
 
@@ -360,5 +360,11 @@
 - [Longest Common Subsequence](dsa-lcs/)
 - [Knapsack (0/1)](dsa-knapsack/)
 - [Shortest Path (Dijkstra)](dsa-graph-shortest-path/)
+
+## Classical ML
+
+### Supervised Models
+
+- [Hypothesis Function](linear-regression-hypothesis-function/)
 
 <!-- exercise-index:end -->
