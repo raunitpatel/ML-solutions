@@ -1,7 +1,7 @@
 class UnionFind:
     def __init__(self, vertices):
         self.parent = {vertex: vertex for vertex in vertices}
-        self.size = dict.fromkeys(self.parent, 1)
+        self.size = {vertex: 1 for vertex in vertices}
 
     def find(self, vertex):
         if self.parent[vertex] != vertex:
