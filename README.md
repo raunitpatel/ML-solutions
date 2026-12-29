@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-305 exercises in course order.
+306 exercises in course order.
 
 ## Python for Engineers
 
@@ -359,5 +359,6 @@
 - [Topological Sort (DAG)](dsa-topological-sort/)
 - [Longest Common Subsequence](dsa-lcs/)
 - [Knapsack (0/1)](dsa-knapsack/)
+- [Shortest Path (Dijkstra)](dsa-graph-shortest-path/)
 
 <!-- exercise-index:end -->
