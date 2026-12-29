@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-303 exercises in course order.
+304 exercises in course order.
 
 ## Python for Engineers
 
@@ -357,5 +357,6 @@
 - [Key-Value Store (Consistent Hashing)](dsa-kv-store/)
 - [Cycle Detection (Union-Find)](dsa-graph-cycles/)
 - [Topological Sort (DAG)](dsa-topological-sort/)
+- [Longest Common Subsequence](dsa-lcs/)
 
 <!-- exercise-index:end -->
