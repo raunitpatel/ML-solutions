@@ -11,15 +11,15 @@ def solve(n: int, edges: list[list[int]], source: int) -> list[int]:
         cannot be reached. dist[source] is 0.
         Aim for O((n + E) log n) time.
     """
-    dist = [float("inf") for vertex in range(n)]
-    dist[source] = 0
-    heap = [(0, source)]
-
     graph = [[] for i in range(n)]
     
     for a,b,w in edges:
         graph[a].append([b,w])
-    
+
+    dist = [float("inf") for vertex in range(n)]
+    dist[source] = 0
+
+    heap = [(0, source)]
 
     while heap:
         distance, vertex = heappop(heap)
