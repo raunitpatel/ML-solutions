@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-319 exercises in course order.
+320 exercises in course order.
 
 ## Python for Engineers
 
@@ -378,5 +378,6 @@
 - [Sigmoid Function](classification-sigmoid/)
 - [Binary Cross-Entropy Loss](classification-bce-loss/)
 - [Gradient of BCE](classification-bce-gradient/)
+- [Decision Boundary / Thresholding](classification-decision-boundary/)
 
 <!-- exercise-index:end -->
