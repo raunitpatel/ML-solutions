@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-311 exercises in course order.
+312 exercises in course order.
 
 ## Python for Engineers
 
@@ -370,5 +370,6 @@
 - [Gradient of MSE with Respect to w and b](linear-regression-mse-gradient/)
 - [One Gradient-Descent Update](linear-regression-gd-step/)
 - [Full Linear Regression Training Loop](linear-regression-training-loop/)
+- [Stretch: L2 Regularization (Ridge)](linear-regression-ridge-gradient/)
 
 <!-- exercise-index:end -->
