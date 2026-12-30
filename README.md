@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-314 exercises in course order.
+315 exercises in course order.
 
 ## Python for Engineers
 
@@ -373,5 +373,6 @@
 - [Stretch: L2 Regularization (Ridge)](linear-regression-ridge-gradient/)
 - [Production Engineering: Mini-Batch Training](linear-regression-production-mini-batch/)
 - [Stretch: L1 Loss (MAE), contrasted against MSE](linear-regression-l1-loss-mae/)
+- [Stretch: Huber Loss, quadratic near zero and linear far from it](linear-regression-huber-loss/)
 
 <!-- exercise-index:end -->
