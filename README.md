@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-320 exercises in course order.
+321 exercises in course order.
 
 ## Python for Engineers
 
@@ -379,5 +379,6 @@
 - [Binary Cross-Entropy Loss](classification-bce-loss/)
 - [Gradient of BCE](classification-bce-gradient/)
 - [Decision Boundary / Thresholding](classification-decision-boundary/)
+- [Full Training Loop](classification-training-loop/)
 
 <!-- exercise-index:end -->
