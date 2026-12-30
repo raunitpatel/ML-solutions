@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-317 exercises in course order.
+318 exercises in course order.
 
 ## Python for Engineers
 
@@ -376,5 +376,6 @@
 - [Stretch: Huber Loss, quadratic near zero and linear far from it](linear-regression-huber-loss/)
 - [Generalization: train/val split and the generalization gap](linear-regression-generalization-train-val-split/)
 - [Sigmoid Function](classification-sigmoid/)
+- [Binary Cross-Entropy Loss](classification-bce-loss/)
 
 <!-- exercise-index:end -->
