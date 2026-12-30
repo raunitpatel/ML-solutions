@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-321 exercises in course order.
+322 exercises in course order.
 
 ## Python for Engineers
 
@@ -380,5 +380,6 @@
 - [Gradient of BCE](classification-bce-gradient/)
 - [Decision Boundary / Thresholding](classification-decision-boundary/)
 - [Full Training Loop](classification-training-loop/)
+- [Stretch: Softmax + Categorical Cross-Entropy](classification-softmax-cce/)
 
 <!-- exercise-index:end -->
