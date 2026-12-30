@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-315 exercises in course order.
+316 exercises in course order.
 
 ## Python for Engineers
 
@@ -374,5 +374,6 @@
 - [Production Engineering: Mini-Batch Training](linear-regression-production-mini-batch/)
 - [Stretch: L1 Loss (MAE), contrasted against MSE](linear-regression-l1-loss-mae/)
 - [Stretch: Huber Loss, quadratic near zero and linear far from it](linear-regression-huber-loss/)
+- [Generalization: train/val split and the generalization gap](linear-regression-generalization-train-val-split/)
 
 <!-- exercise-index:end -->
