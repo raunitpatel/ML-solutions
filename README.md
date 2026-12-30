@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-313 exercises in course order.
+314 exercises in course order.
 
 ## Python for Engineers
 
@@ -372,5 +372,6 @@
 - [Full Linear Regression Training Loop](linear-regression-training-loop/)
 - [Stretch: L2 Regularization (Ridge)](linear-regression-ridge-gradient/)
 - [Production Engineering: Mini-Batch Training](linear-regression-production-mini-batch/)
+- [Stretch: L1 Loss (MAE), contrasted against MSE](linear-regression-l1-loss-mae/)
 
 <!-- exercise-index:end -->
