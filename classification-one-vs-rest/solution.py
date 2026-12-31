@@ -25,7 +25,7 @@ def train_one_vs_rest(
     weights = np.zeros((num_classes, in_features))
     biases = np.zeros(num_classes)
     for class_index in range(num_classes):
-        binary_target = (target == class_index).astype(float)
+        binary_target = (target == class_index)
         weight, bias = train_logistic_regression(input, binary_target, lr, epochs)
         weights[class_index] = weight
         biases[class_index] = bias
