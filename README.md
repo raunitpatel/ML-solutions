@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-325 exercises in course order.
+326 exercises in course order.
 
 ## Python for Engineers
 
@@ -384,5 +384,6 @@
 - [Stretch: Class Imbalance Handling](classification-weighted-bce/)
 - [Production Engineering: Fused, Numerically-Stable Loss](classification-production-bce-with-logits/)
 - [LogSoftmax + NLLLoss: the two pieces CrossEntropyLoss actually fuses](classification-logsoftmax-nllloss/)
+- [Production Engineering: detecting train/serve distribution shift](classification-distribution-shift-detection/)
 
 <!-- exercise-index:end -->
