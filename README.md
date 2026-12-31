@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-324 exercises in course order.
+325 exercises in course order.
 
 ## Python for Engineers
 
@@ -383,5 +383,6 @@
 - [Stretch: Softmax + Categorical Cross-Entropy](classification-softmax-cce/)
 - [Stretch: Class Imbalance Handling](classification-weighted-bce/)
 - [Production Engineering: Fused, Numerically-Stable Loss](classification-production-bce-with-logits/)
+- [LogSoftmax + NLLLoss: the two pieces CrossEntropyLoss actually fuses](classification-logsoftmax-nllloss/)
 
 <!-- exercise-index:end -->
