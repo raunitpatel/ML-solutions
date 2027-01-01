@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-340 exercises in course order.
+341 exercises in course order.
 
 ## Python for Engineers
 
@@ -400,6 +400,7 @@
 - [Bias-variance tradeoff](evaluation-bias-variance-tradeoff/)
 - [Grid search over a hyperparameter grid](evaluation-grid-search/)
 - [Random search, contrasted against grid search](evaluation-random-search/)
+- [Note: Bayesian optimization for hyperparameter search](evaluation-bayesian-optimization/)
 - [Learning curves: training/validation error vs. dataset size](evaluation-learning-curves/)
 - [Validation curves: training/validation error vs. one hyperparameter](evaluation-validation-curves/)
 
