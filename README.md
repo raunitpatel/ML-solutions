@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-331 exercises in course order.
+332 exercises in course order.
 
 ## Python for Engineers
 
@@ -389,6 +389,7 @@
 - [Linear Regression: closed form (Normal Equation)](regularized-linear-models-normal-equation/)
 - [Ridge Regression (L2)](regularized-linear-models-ridge-regression/)
 - [Lasso Regression (L1), contrasted against Ridge](regularized-linear-models-lasso-regression/)
+- [Elastic Net: combining L1 and L2 penalties](regularized-linear-models-elastic-net/)
 - [Perceptron learning rule](perceptron-perceptron-learning-rule/)
 
 <!-- exercise-index:end -->
