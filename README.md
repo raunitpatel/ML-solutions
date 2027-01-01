@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-333 exercises in course order.
+334 exercises in course order.
 
 ## Python for Engineers
 
@@ -391,6 +391,7 @@
 - [Lasso Regression (L1), contrasted against Ridge](regularized-linear-models-lasso-regression/)
 - [Elastic Net: combining L1 and L2 penalties](regularized-linear-models-elastic-net/)
 - [Polynomial features: expanding inputs before a linear model](regularized-linear-models-polynomial-features/)
+- [Ridge Regression From Scratch: Solving the Normal Equation by Hand](regularized-linear-models-ridge-regression-gaussian-elimination/)
 - [Perceptron learning rule](perceptron-perceptron-learning-rule/)
 
 <!-- exercise-index:end -->
