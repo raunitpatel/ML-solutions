@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-328 exercises in course order.
+329 exercises in course order.
 
 ## Python for Engineers
 
@@ -386,6 +386,7 @@
 - [LogSoftmax + NLLLoss: the two pieces CrossEntropyLoss actually fuses](classification-logsoftmax-nllloss/)
 - [Production Engineering: detecting train/serve distribution shift](classification-distribution-shift-detection/)
 - [Multiclass via One-vs-Rest, contrasted against Softmax](classification-one-vs-rest/)
+- [Linear Regression: closed form (Normal Equation)](regularized-linear-models-normal-equation/)
 - [Perceptron learning rule](perceptron-perceptron-learning-rule/)
 
 <!-- exercise-index:end -->
