@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-334 exercises in course order.
+335 exercises in course order.
 
 ## Python for Engineers
 
@@ -393,5 +393,9 @@
 - [Polynomial features: expanding inputs before a linear model](regularized-linear-models-polynomial-features/)
 - [Ridge Regression From Scratch: Solving the Normal Equation by Hand](regularized-linear-models-ridge-regression-gaussian-elimination/)
 - [Perceptron learning rule](perceptron-perceptron-learning-rule/)
+
+### Evaluation & Model Selection
+
+- [Train/test split, k-fold cross-validation, bootstrapping](evaluation-splitting-and-resampling/)
 
 <!-- exercise-index:end -->
