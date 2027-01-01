@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-336 exercises in course order.
+337 exercises in course order.
 
 ## Python for Engineers
 
@@ -398,5 +398,6 @@
 
 - [Train/test split, k-fold cross-validation, bootstrapping](evaluation-splitting-and-resampling/)
 - [Bias-variance tradeoff](evaluation-bias-variance-tradeoff/)
+- [Validation curves: training/validation error vs. one hyperparameter](evaluation-validation-curves/)
 
 <!-- exercise-index:end -->
