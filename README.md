@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-330 exercises in course order.
+331 exercises in course order.
 
 ## Python for Engineers
 
@@ -388,6 +388,7 @@
 - [Multiclass via One-vs-Rest, contrasted against Softmax](classification-one-vs-rest/)
 - [Linear Regression: closed form (Normal Equation)](regularized-linear-models-normal-equation/)
 - [Ridge Regression (L2)](regularized-linear-models-ridge-regression/)
+- [Lasso Regression (L1), contrasted against Ridge](regularized-linear-models-lasso-regression/)
 - [Perceptron learning rule](perceptron-perceptron-learning-rule/)
 
 <!-- exercise-index:end -->
