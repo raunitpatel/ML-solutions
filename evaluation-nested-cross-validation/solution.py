@@ -42,7 +42,7 @@ def generate_param_combinations(param_grid: dict[str, list]) -> list[dict]:
     return [dict(zip(names, values)) for values in product(*candidates)]
 
 
-def grid_search_with_scores(param_grid: dict[str, list], train_and_predict_fn: Callable[[dict, np.ndarray, np.ndarray, np.ndarray], np.ndarray], score_fn: Callable[[np.ndarray, np.ndarray], float], train_input: np.ndarray, train_labels: np.ndarray, test_input: np.ndarray, test_labels: np.ndarray) -> dict:
+def _grid_search_one_fold(param_grid: dict[str, list], train_and_predict_fn: Callable[[dict, np.ndarray, np.ndarray, np.ndarray], np.ndarray], score_fn: Callable[[np.ndarray, np.ndarray], float], train_input: np.ndarray, train_labels: np.ndarray, test_input: np.ndarray, test_labels: np.ndarray) -> dict:
     """
     fit_and_score_fn(params: dict) -> float: trains a model with these
     hyperparameters and returns a validation score (higher is better).
@@ -116,7 +116,7 @@ def nested_cross_validation(
             X_test_inner = X_train_outer[inner_test_idx]
             y_test_inner = y_train_outer[inner_test_idx]
 
-            dic = grid_search_with_scores(param_grid,train_and_predict_fn,score_fn, X_train_inner, y_train_inner, X_test_inner, y_test_inner)
+            dic = _grid_search_one_fold(param_grid,train_and_predict_fn,score_fn, X_train_inner, y_train_inner, X_test_inner, y_test_inner)
 
             params = dic["best_params"]
             score = dic["best_score"]
