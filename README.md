@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-342 exercises in course order.
+343 exercises in course order.
 
 ## Python for Engineers
 
@@ -404,5 +404,6 @@
 - [Early stopping: halting training at the best validation checkpoint](evaluation-early-stopping/)
 - [Learning curves: training/validation error vs. dataset size](evaluation-learning-curves/)
 - [Validation curves: training/validation error vs. one hyperparameter](evaluation-validation-curves/)
+- [Nested cross-validation, and why plain CV leaks hyperparameter choices](evaluation-nested-cross-validation/)
 
 <!-- exercise-index:end -->
