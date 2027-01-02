@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-346 exercises in course order.
+347 exercises in course order.
 
 ## Python for Engineers
 
@@ -406,6 +406,7 @@
 - [Learning curves: training/validation error vs. dataset size](evaluation-learning-curves/)
 - [Validation curves: training/validation error vs. one hyperparameter](evaluation-validation-curves/)
 - [Nested cross-validation, and why plain CV leaks hyperparameter choices](evaluation-nested-cross-validation/)
+- [F-beta score](evaluation-classification-fbeta-score/)
 - [Majority-class baseline](evaluation-majority-class-baseline/)
 - [Mean regressor baseline](evaluation-mean-regressor-baseline/)
 
