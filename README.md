@@ -2,7 +2,7 @@
 
 <!-- exercise-index:start -->
 
-345 exercises in course order.
+346 exercises in course order.
 
 ## Python for Engineers
 
@@ -397,6 +397,7 @@
 ### Evaluation & Model Selection
 
 - [Train/test split, k-fold cross-validation, bootstrapping](evaluation-splitting-and-resampling/)
+- [Precision, Recall, F1, ROC, AUC](evaluation-classification-metrics/)
 - [Bias-variance tradeoff](evaluation-bias-variance-tradeoff/)
 - [Grid search over a hyperparameter grid](evaluation-grid-search/)
 - [Random search, contrasted against grid search](evaluation-random-search/)
